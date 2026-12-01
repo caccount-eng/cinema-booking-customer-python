@@ -32,7 +32,7 @@ The repo has fake sample data so you can try it straight away. You can sign up f
 
 ## Files
 
-|--------------------------| ---------------------------------------------------|
+
 | File                     | What it stores                                     |
 |--------------------------| ---------------------------------------------------|
 | `customer.py`            | The program                                        |
@@ -41,7 +41,7 @@ The repo has fake sample data so you can try it straight away. You can sign up f
 | `movies.txt`             | Movie list, showtimes, prices                      |
 | `Booking.txt`            | All bookings                                       |
 | `M001.txt`, `M...txt`    | Seat map for each movie (`o` = open, `x` = taken)  |
-|--------------------------| ---------------------------------------------------|
+
 
 ## Known limitations
 
