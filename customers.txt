@@ -1,0 +1,2 @@
+CustomerID,Name,Contact Number
+C001,Test User,0120000000

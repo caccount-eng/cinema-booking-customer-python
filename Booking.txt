@@ -1,0 +1,5 @@
+BookingID,CustomerID,MovieID,SeatNumber,PaymentStatus
+B003,C003,M003,C1,Unpaid
+B006,C008,M002,E2,paid
+B007,C002,M005,A5,paid
+B004,C001,M001,E2,Paid
